@@ -1,0 +1,12 @@
+ .img-carousel {
+  max-height: 400px;
+  object-fit: cover;
+}
+
+.carousel-caption-custom {
+  background: rgba(17, 24, 39, 0.85);
+  backdrop-filter: blur(4px);
+  border-radius: 8px;
+  padding: 1rem 1.5rem;
+  border: 1px solid #1F2937;
+}
