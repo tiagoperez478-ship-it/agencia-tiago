@@ -305,3 +305,10 @@ ul {
         gap: 1.5rem;
     }
 }
+
+/* ============================================
+   9. CONTRASTE DE TEXTO (Pre-entrega 9)
+   ============================================ */
+.texto-accesible {
+    color: #D1D5DB !important;
+}
