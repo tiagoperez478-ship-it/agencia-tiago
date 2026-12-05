@@ -1,0 +1,19 @@
+@use 'variables' as v;
+
+// Mixin parametrizado para transiciones consistentes.
+@mixin transition($properties: all, $duration: 0.3s, $timing: ease) {
+  transition: $properties $duration $timing;
+}
+
+// Mixin parametrizado para un indicador de foco visible.
+@mixin focus-ring($color: #FFFFFF, $offset: 2px) {
+  outline: 2px solid $color;
+  outline-offset: $offset;
+}
+
+// Mixin parametrizado para grillas responsivas.
+@mixin responsive-grid($columns: 2, $gap: 1.5rem) {
+  display: grid;
+  grid-template-columns: repeat($columns, minmax(0, 1fr));
+  gap: $gap;
+}
