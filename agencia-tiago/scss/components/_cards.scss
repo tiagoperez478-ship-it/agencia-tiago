@@ -1,0 +1,46 @@
+@use '../utilities/variables' as v;
+@use '../utilities/mixins' as m;
+
+// Placeholder compartido: @extend evita repetir la base visual de las superficies.
+%surface-card {
+  background-color: v.$color-bg-card;
+  border: 1px solid v.$color-border;
+  border-radius: 12px;
+}
+
+.tarjeta-destacada {
+  @extend %surface-card;
+  padding: 1.5rem;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+}
+
+.tarjeta-servicio {
+  background-color: rgba(255, 255, 255, 0.02);
+  border-left: 3px solid v.$color-primary;
+  padding: 1.5rem;
+  border-radius: 0 8px 8px 0;
+  @include m.transition(transform, 0.3s, ease);
+  transition-property: transform, border-color;
+
+  &:hover {
+    transform: translateY(-4px);
+    border-left-color: v.$color-primary-hover;
+  }
+}
+
+.card-custom {
+  @extend %surface-card;
+  overflow: hidden;
+  color: v.$color-text-main;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 25px rgba(99, 102, 241, 0.2);
+  }
+
+  img {
+    height: 200px;
+    object-fit: cover;
+  }
+}
