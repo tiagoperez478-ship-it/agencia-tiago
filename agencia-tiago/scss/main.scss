@@ -1,0 +1,14 @@
+// Punto de entrada único de Sass. Compilar con:
+// sass scss/main.scss styles/styles.css --style expanded
+@use 'utilities/variables';
+@use 'utilities/mixins';
+@use 'base/reset';
+@use 'base/typography';
+@use 'layout/header';
+@use 'layout/main';
+@use 'layout/footer';
+@use 'components/cards';
+@use 'components/carousel';
+@use 'components/buttons';
+@use 'components/forms';
+@use 'components/animations';
