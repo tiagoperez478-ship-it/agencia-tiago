@@ -53,10 +53,17 @@ agencia-tiago/
 
 ## Compilar los estilos
 
-El archivo `scss/main.scss` importa todos los partials. Para generar la hoja CSS que utilizan las páginas, ejecutar desde la carpeta `agencia-tiago`:
+El archivo `scss/main.scss` importa todos los partials. Para instalar Sass y generar la hoja CSS que utilizan las páginas, ejecutar desde la carpeta `agencia-tiago`:
 
 ```bash
-sass scss/main.scss styles/styles.css --style expanded
+npm install
+npm run build:css
+```
+
+Durante el desarrollo se puede mantener la compilación automática con:
+
+```bash
+npm run watch:css
 ```
 
 **Importante:** editar los archivos SCSS dentro de `scss/`; `styles/styles.css` es el archivo compilado que consume el navegador.
