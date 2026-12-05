@@ -1,18 +1,22 @@
 # TP Studio - Agencia de Desarrollo Web y Marketing Digital
 
-Sitio web institucional desarrollado para **TP Studio**, agencia enfocada en el diseño de experiencias web, maquetación responsiva y optimización digital.
+Sitio web institucional desarrollado para **TP Studio**, un estudio enfocado en diseño y desarrollo web, maquetación responsiva y optimización de experiencias digitales.
 
-## 🚀 Enlaces del Proyecto
-- **Repositorio GitHub:** [https://github.com/tiagoperez478-ship-it/agencia-tiago](https://github.com/tiagoperez478-ship-it/agencia-tiago)
+## Enlaces del proyecto
 
-## 🛠️ Tecnologías y Metodologías Aplicadas
-- **HTML5 Semántico y SEO On-Page:** Estructura organizada en 5 páginas con etiquetas meta optimizadas, jerarquía de encabezados y atributos de accesibilidad (`alt`).
-- **CSS3 & SASS (SCSS Modular):** Arquitectura de estilos estructurada mediante partials (`utilities/`, `base/`, `layout/`, `components/`) compilados de forma unificada en `main.scss`.
-- **CSS Grid & Flexbox:** Maquetación avanzada utilizando áreas de grilla, unidades relativas y control de alineación adaptable.
-- **Bootstrap 5.3 (CDN):** Navbar responsiva y componentes interactivos como el Carousel.
-- **Animaciones Avanzadas:** Integración de la librería **AOS (Animate On Scroll)** para efectos dinámicos al desplazar la página.
+- **Repositorio GitHub:** https://github.com/tiagoperez478-ship-it/agencia-tiago
 
-## 📁 Estructura del Repositorio
+## Tecnologías y metodologías
+
+- **HTML5 semántico y SEO On-Page:** cinco páginas con títulos y meta descriptions específicas, jerarquía de encabezados y atributos alternativos descriptivos.
+- **SCSS modular:** estilos organizados en partials por responsabilidad. `scss/main.scss` es el único punto de entrada.
+- **CSS Grid y Flexbox:** maquetación mobile-first con breakpoints para tablet (768 px) y escritorio (1024 px).
+- **Bootstrap 5.3:** navbar responsiva y carrusel.
+- **AOS:** animaciones al desplazarse por las páginas.
+- **Accesibilidad:** contraste de texto, textos alternativos, foco visible y respeto por la preferencia de movimiento reducido.
+
+## Estructura del proyecto
+
 ```text
 agencia-tiago/
 ├── index.html
@@ -21,6 +25,38 @@ agencia-tiago/
 │   ├── proyectos.html
 │   ├── servicios.html
 │   └── sobre-mi.html
+├── Imagenes/
+│   ├── foto-perfil-tp-studio.jpg
+│   └── marketing-digital.jpg
 ├── scss/
+│   ├── main.scss
+│   ├── utilities/
+│   │   ├── _variables.scss
+│   │   └── _mixins.scss
+│   ├── base/
+│   │   ├── _reset.scss
+│   │   └── _typography.scss
+│   ├── layout/
+│   │   ├── _header.scss
+│   │   ├── _main.scss
+│   │   └── _footer.scss
+│   └── components/
+│       ├── _cards.scss
+│       ├── _carousel.scss
+│       ├── _buttons.scss
+│       ├── _forms.scss
+│       └── _animations.scss
 ├── styles/
+│   └── styles.css
 └── README.md
+```
+
+## Compilar los estilos
+
+El archivo `scss/main.scss` importa todos los partials. Para generar la hoja CSS que utilizan las páginas, ejecutar desde la carpeta `agencia-tiago`:
+
+```bash
+sass scss/main.scss styles/styles.css --style expanded
+```
+
+**Importante:** editar los archivos SCSS dentro de `scss/`; `styles/styles.css` es el archivo compilado que consume el navegador.
