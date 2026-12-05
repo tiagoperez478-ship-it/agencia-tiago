@@ -1,4 +1,5 @@
 @use '../utilities/variables' as v;
+@use '../utilities/mixins' as m;
 
 .main-layout {
   width: 100%;
@@ -29,8 +30,7 @@
   }
 
   .contenedor-grilla {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: v.$spacing-unit * 1.5;
+    @include m.responsive-grid(2, v.$spacing-unit * 1.5);
   }
 }
 
