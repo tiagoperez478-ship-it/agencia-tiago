@@ -1,0 +1,31 @@
+@use '../utilities/variables' as v;
+@use '../utilities/mixins' as m;
+
+.boton-principal {
+  display: inline-block;
+  background-color: v.$color-primary;
+  color: #FFFFFF;
+  font-weight: 600;
+  padding: 0.85rem 1.75rem;
+  border-radius: 8px;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+
+  &:hover {
+    background-color: v.$color-primary-hover;
+    color: #FFFFFF;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 15px rgba(99, 102, 241, 0.4);
+  }
+
+  &:focus {
+    @include m.focus-ring(#FFFFFF, 2px);
+  }
+
+  &:active {
+    background-color: v.$color-primary-active;
+    transform: translateY(0);
+  }
+}
