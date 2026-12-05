@@ -1,0 +1,39 @@
+@use '../utilities/variables' as v;
+@use '../utilities/mixins' as m;
+
+.formulario-contacto {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-unit * 1.25;
+  margin-top: v.$spacing-unit;
+}
+
+.campo-form {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-unit * 0.5;
+
+  label {
+    font-weight: 600;
+    font-size: 0.95rem;
+    color: v.$color-text-main;
+  }
+
+  input,
+  textarea {
+    width: 100%;
+    padding: 0.85rem 1rem;
+    background-color: v.$color-bg-main;
+    border: 1px solid v.$color-border;
+    border-radius: 8px;
+    color: v.$color-text-main;
+    font-family: v.$font-family;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease;
+
+    &:focus {
+      outline: none;
+      border-color: v.$color-primary;
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.25);
+    }
+  }
+}
