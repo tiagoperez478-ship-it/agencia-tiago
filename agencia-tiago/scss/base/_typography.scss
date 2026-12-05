@@ -1,0 +1,26 @@
+@use '../utilities/variables' as v;
+
+:root {
+  --color-bg-main: #{v.$color-bg-main};
+  --color-bg-card: #{v.$color-bg-card};
+  --color-bg-header: #{v.$color-bg-header};
+  --color-primary: #{v.$color-primary};
+  --color-primary-hover: #{v.$color-primary-hover};
+  --color-primary-active: #{v.$color-primary-active};
+  --color-text-main: #{v.$color-text-main};
+  --color-text-muted: #{v.$color-text-muted};
+  --color-border: #{v.$color-border};
+  --font-family: #{v.$font-family};
+}
+
+body {
+  font-family: v.$font-family;
+  background-color: v.$color-bg-main;
+  color: v.$color-text-main;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+
+.texto-accesible {
+  color: v.$color-text-accessible !important;
+}
