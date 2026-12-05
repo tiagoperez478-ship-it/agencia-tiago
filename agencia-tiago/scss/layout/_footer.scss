@@ -1,0 +1,28 @@
+@use '../utilities/variables' as v;
+@use '../utilities/mixins' as m;
+
+.footer-principal {
+  background-color: v.$color-bg-header;
+  border-top: 1px solid v.$color-border;
+  padding: 2.5rem 1rem;
+  text-align: center;
+  margin-top: v.$spacing-unit * 3;
+}
+
+.lista-footer {
+  display: flex;
+  justify-content: center;
+  gap: v.$spacing-unit * 1.5;
+  margin-top: v.$spacing-unit;
+}
+
+.footer-enlace {
+  color: v.$color-text-muted;
+  text-decoration: none;
+  @include m.transition(color, 0.3s, ease);
+
+  &:hover,
+  &:focus {
+    color: v.$color-primary;
+  }
+}
