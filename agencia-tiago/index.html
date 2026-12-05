@@ -19,7 +19,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
     
-    <!-- Hoja de estilos compilada desde SCSS (Pre-entrega 7) -->
+    <!-- Hoja de estilos principal -->
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
@@ -48,7 +48,24 @@
     <!-- Contenido Principal -->
     <main class="main-layout container py-4">
 
-        <!-- 2. COMPONENTE CAROUSEL DE BOOTSTRAP -->
+        <!-- 2. HERO CON GRID: el H1 aparece antes de los H2 del carrusel -->
+        <section class="tarjeta-destacada hero-grid mb-5 p-4 rounded-4 shadow-lg text-white" data-aos="fade-up" data-aos-delay="100">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6 hero-texto">
+                    <h1>Transformamos tu presencia digital con soluciones a medida</h1>
+                    <p class="lead fs-6 texto-accesible mb-4">En <strong>TP Studio</strong> creamos sitios web responsivos, tiendas e-commerce y estrategias optimizadas en SEO para destacar tu negocio.</p>
+                    <a href="pages/contacto.html" class="btn btn-primary px-4 py-2 fw-semibold rounded-3">Iniciar Proyecto</a>
+                </div>
+                <div class="col-lg-6 hero-imagen">
+                    <figure class="m-0">
+                        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=800&auto=format&fit=crop" class="img-fluid w-100 rounded-3 border border-secondary shadow" alt="Diseñador web trabajando en maquetación de interfaz y código fuente">
+                        <figcaption class="text-center texto-accesible small mt-2">Diseño responsivo centrado en la experiencia de usuario.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. COMPONENTE CAROUSEL DE BOOTSTRAP -->
         <section class="mb-5" data-aos="fade-up">
             <div id="carouselHome" class="carousel slide rounded-4 overflow-hidden shadow-lg" data-bs-ride="carousel">
                 <div class="carousel-indicators">
@@ -79,23 +96,6 @@
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
                     <span class="visually-hidden">Siguiente</span>
                 </button>
-            </div>
-        </section>
-
-        <!-- 3. HERO CON GRID -->
-        <section class="tarjeta-destacada hero-grid mb-5 p-4 rounded-4 shadow-lg text-white" data-aos="fade-up" data-aos-delay="100">
-            <div class="row align-items-center g-4">
-                <div class="col-lg-6 hero-texto">
-                    <h1>Transformamos tu presencia digital con soluciones a medida</h1>
-                    <p class="lead fs-6 text-secondary mb-4">En <strong>TP Studio</strong> creamos sitios web responsivos, tiendas e-commerce y estrategias optimizadas en SEO para destacar tu negocio.</p>
-                    <a href="pages/contacto.html" class="btn btn-primary px-4 py-2 fw-semibold rounded-3">Iniciar Proyecto</a>
-                </div>
-                <div class="col-lg-6 hero-imagen">
-                    <figure class="m-0">
-                        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=800&auto=format&fit=crop" class="img-fluid w-100 rounded-3 border border-secondary shadow" alt="Diseñador web trabajando en maquetación de interfaz y código fuente">
-                        <figcaption class="text-center text-secondary small mt-2">Diseño responsivo centrado en la experiencia de usuario.</figcaption>
-                    </figure>
-                </div>
             </div>
         </section>
 
