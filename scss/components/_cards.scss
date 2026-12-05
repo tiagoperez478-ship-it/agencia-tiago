@@ -1,47 +1,15 @@
-@use "../utilities/variables" as *;
-@use "../utilities/mixins" as *;
-
-.tarjeta-destacada {
-  @extend %tarjeta-base;
-
-  // Animación nativa (Pre-entrega 8)
-  animation: fadeIn 0.8s ease-in-out;
-
-  &:hover {
-    border-color: rgba($color-primario, 0.4);
-  }
-}
-
-.contenedor-grilla {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 1.5rem;
-}
-
+@use '../utilities/variables' as v;
+@use '../utilities/mixins' as m;
+.tarjeta-destacada { @extend %surface-card; padding: (v.$spacing-unit * 1.5); }
 .tarjeta-servicio {
-  @extend %tarjeta-base;
-  padding: 1.5rem;
-
-  h3 {
-    font-size: 1.25rem;
-    margin-bottom: 0.75rem;
-    color: $color-texto;
-  }
-
-  p {
-    color: $color-secundario;
-    font-size: 0.95rem;
-    margin: 0;
-  }
+  background-color: rgba(255,255,255,.02); border-left: 3px solid v.$color-primary;
+  padding: (v.$spacing-unit * 1.5); border-radius: 0 8px 8px 0;
+  transition: transform .3s ease, border-color .3s ease;
+  &:hover { transform: translateY(-4px); border-left-color: v.$color-primary-hover; }
 }
-
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(15px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
+.card-custom {
+  @extend %surface-card; overflow: hidden; color: v.$color-text-main;
+  transition: transform .3s ease, box-shadow .3s ease;
+  &:hover { transform: translateY(-5px); box-shadow: 0 12px 25px rgba(99,102,241,.2); }
+  img { height: 200px; object-fit: cover; }
 }

@@ -1,0 +1,10 @@
+@use '../utilities/variables' as v;
+body {
+  font-family: v.$font-family;
+  background-color: v.$color-bg-main;
+  color: v.$color-text-main;
+  line-height: 1.7;
+  -webkit-font-smoothing: antialiased;
+}
+h1 { font-size: 2rem; line-height: 1.25; animation: entrada-suave .5s ease both; }
+h1, h2, h3, h4, h5, h6 { font-weight: 700; }

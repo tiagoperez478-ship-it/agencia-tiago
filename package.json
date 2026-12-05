@@ -1,0 +1,13 @@
+{
+  "name": "tp-studio-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web de TP Studio",
+  "scripts": {
+    "build:css": "sass scss/main.scss styles/styles.css --style=expanded --no-source-map",
+    "watch:css": "sass --watch scss/main.scss:styles/styles.css --style=expanded"
+  },
+  "devDependencies": {
+    "sass": "^1.83.0"
+  }
+}

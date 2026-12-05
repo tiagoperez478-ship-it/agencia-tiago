@@ -1,17 +1,23 @@
-@use "variables" as *;
+@use 'variables' as v;
 
-@mixin flex-center($direction: row) {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-direction: $direction;
+@mixin transition($properties: all, $duration: .3s, $timing: ease) {
+  transition: $properties $duration $timing;
 }
 
-// Requisito Pre-entrega 8: @extend
-%tarjeta-base {
-  background-color: $color-card;
-  border: 1px solid rgba(255, 255, 255, 0.1);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
-  border-radius: $radio-borde;
-  transition: $transicion-suave;
+@mixin focus-ring($color: #fff) {
+  outline: 2px solid $color;
+  outline-offset: 2px;
+}
+
+@mixin responsive-grid($columns: 2, $gap: 1.25rem) {
+  display: grid;
+  grid-template-columns: repeat($columns, minmax(0, 1fr));
+  gap: $gap;
+}
+
+%surface-card {
+  background-color: v.$color-bg-card;
+  border: 1px solid v.$color-border;
+  border-radius: v.$radius-card;
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, .5);
 }

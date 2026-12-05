@@ -3,28 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <!-- Pre-entrega 9: SEO On-Page y Meta Description -->
-    <title>TP Studio | Agencia de Desarrollo Web y Marketing Digital</title>
+
+    <title>Desarrollo Web y Marketing Digital | TP Studio</title>
     <meta name="description" content="En TP Studio creamos sitios web responsivos, tiendas e-commerce y estrategias de marketing digital de alto impacto para impulsar tu negocio.">
-    
+    <meta name="keywords" content="TP Studio, desarrollo web, diseño web, marketing digital, sitios web responsivos, tiendas online">
+
     <!-- Bootstrap CSS 5.3 CDN -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
-    
+
     <!-- Librería de Animación AOS CSS -->
     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
-    
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    
-    <!-- Hoja de estilos compilada desde SCSS (Pre-entrega 7) -->
+
+    <!-- Hoja de estilos principal -->
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 <body>
 
-    <!-- 1. NAVBAR DE BOOTSTRAP -->
+    <!-- Navbar -->
     <header class="sticky-top">
         <nav class="navbar navbar-expand-lg navbar-dark header-bootstrap">
             <div class="container-fluid px-4">
@@ -48,8 +48,25 @@
     <!-- Contenido Principal -->
     <main class="main-layout container py-4">
 
-        <!-- 2. COMPONENTE CAROUSEL DE BOOTSTRAP -->
-        <section class="mb-5" data-aos="fade-up">
+        <!-- Encabezado principal y propuesta de valor -->
+        <section class="tarjeta-destacada hero-grid mb-5 p-4 rounded-4 shadow-lg text-white" data-aos="fade-up">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-6 hero-texto">
+                    <h1 class="mb-3">Transformamos tu presencia digital con soluciones a medida</h1>
+                    <p class="lead fs-6 text-light mb-4">En <strong>TP Studio</strong> creamos sitios web responsivos, tiendas e-commerce y estrategias optimizadas en SEO para destacar tu negocio.</p>
+                    <a href="pages/contacto.html" class="btn btn-primary px-4 py-2 fw-semibold rounded-3">Iniciar Proyecto</a>
+                </div>
+                <div class="col-lg-6 hero-imagen">
+                    <figure class="m-0">
+                        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=800&auto=format&fit=crop" class="img-fluid w-100 rounded-3 border border-secondary shadow" alt="Diseñador web trabajando en maquetación de interfaz y código fuente">
+                        <figcaption class="text-center text-light small mt-2">Diseño responsivo centrado en la experiencia de usuario.</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- Carrusel de destacados -->
+        <section class="mb-5" data-aos="fade-up" data-aos-delay="100">
             <div id="carouselHome" class="carousel slide rounded-4 overflow-hidden shadow-lg" data-bs-ride="carousel">
                 <div class="carousel-indicators">
                     <button type="button" data-bs-target="#carouselHome" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
@@ -59,15 +76,15 @@
                     <div class="carousel-item active">
                         <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1200&auto=format&fit=crop" class="d-block w-100 img-fluid" alt="Estrategia y marketing digital orientada al crecimiento de pymes" style="max-height: 420px; object-fit: cover;">
                         <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-3">
-                            <h2>Estrategia & Marketing Digital</h2>
-                            <p>Impulsamos tu marca con análisis de datos e impresiones de alto impacto.</p>
+                            <h2>Estrategia &amp; Marketing Digital</h2>
+                            <p class="text-light mb-0">Impulsamos tu marca con análisis de datos e impresiones de alto impacto.</p>
                         </div>
                     </div>
                     <div class="carousel-item">
                         <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1200&auto=format&fit=crop" class="d-block w-100 img-fluid" alt="Plataformas de comercio electrónico y analítica web" style="max-height: 420px; object-fit: cover;">
                         <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-75 rounded p-3">
                             <h2>Plataformas E-commerce</h2>
-                            <p>Desarrollo web optimizado para maximizar tus ventas online.</p>
+                            <p class="text-light mb-0">Desarrollo web optimizado para maximizar tus ventas online.</p>
                         </div>
                     </div>
                 </div>
@@ -82,39 +99,22 @@
             </div>
         </section>
 
-        <!-- 3. HERO CON GRID -->
-        <section class="tarjeta-destacada hero-grid mb-5 p-4 rounded-4 shadow-lg text-white" data-aos="fade-up" data-aos-delay="100">
-            <div class="row align-items-center g-4">
-                <div class="col-lg-6 hero-texto">
-                    <h1>Transformamos tu presencia digital con soluciones a medida</h1>
-                    <p class="lead fs-6 text-secondary mb-4">En <strong>TP Studio</strong> creamos sitios web responsivos, tiendas e-commerce y estrategias optimizadas en SEO para destacar tu negocio.</p>
-                    <a href="pages/contacto.html" class="btn btn-primary px-4 py-2 fw-semibold rounded-3">Iniciar Proyecto</a>
-                </div>
-                <div class="col-lg-6 hero-imagen">
-                    <figure class="m-0">
-                        <img src="https://images.unsplash.com/photo-1522542550221-31fd19575a2d?q=80&w=800&auto=format&fit=crop" class="img-fluid w-100 rounded-3 border border-secondary shadow" alt="Diseñador web trabajando en maquetación de interfaz y código fuente">
-                        <figcaption class="text-center text-secondary small mt-2">Diseño responsivo centrado en la experiencia de usuario.</figcaption>
-                    </figure>
-                </div>
-            </div>
-        </section>
-
-        <!-- 4. SERVICIOS DESTACADOS -->
+        <!-- Servicios Destacados -->
         <section class="tarjeta-destacada p-4 rounded-4 mb-4" data-aos="fade-up" data-aos-delay="200">
             <h2 class="mb-4 text-center fw-bold">Nuestros Servicios Destacados</h2>
             <div class="contenedor-grilla">
                 <article class="tarjeta-servicio">
-                    <h3>Desarrollo Web & Landing Pages</h3>
+                    <h3>Desarrollo Web &amp; Landing Pages</h3>
                     <p>Páginas institucionales y de aterrizaje ultrarrápidas, adaptadas para mobile y desktop.</p>
                 </article>
 
                 <article class="tarjeta-servicio">
-                    <h3>E-commerce & Tiendas Online</h3>
+                    <h3>E-commerce &amp; Tiendas Online</h3>
                     <p>Plataformas de venta online con catálogo adaptable e integración de pagos.</p>
                 </article>
 
                 <article class="tarjeta-servicio">
-                    <h3>Optimización & Mantenimiento</h3>
+                    <h3>Optimización &amp; Mantenimiento</h3>
                     <p>Mejora de rendimiento, auditoría SEO y actualización continua de contenido.</p>
                 </article>
             </div>
@@ -125,7 +125,7 @@
     <footer class="footer-principal py-4 text-center">
         <p>&copy; 2026 TP Studio. Todos los derechos reservados.</p>
         <p>Síguenos en nuestras redes sociales:</p>
-        <ul class="lista-footer d-flex justify-content-center gap-3 list-unstyled">
+        <ul class="lista-footer">
             <li><a class="footer-enlace" href="https://www.instagram.com/tiagoperez_10/?hl=es-la" target="_blank" rel="noopener noreferrer">Instagram</a></li>
             <li><a class="footer-enlace" href="https://www.linkedin.com/in/tiago-perez-0bee0031b/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
         </ul>
@@ -133,11 +133,11 @@
 
     <!-- Bootstrap JS CDN -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
-    
+
     <!-- Librería de Animación AOS JS -->
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <script>
-        AOS.init();
+        AOS.init({ duration: 700, once: true, offset: 80 });
     </script>
 </body>
 </html>

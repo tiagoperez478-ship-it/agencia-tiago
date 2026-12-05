@@ -1,7 +1,19 @@
-@use "../utilities/variables" as *;
-
-header {
-  background-color: rgba($color-fondo, 0.95);
-  backdrop-filter: blur(10px);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+@use '../utilities/variables' as v;
+@use '../utilities/mixins' as m;
+.header-bootstrap {
+  background-color: v.$color-bg-header !important;
+  border-bottom: 1px solid v.$color-border;
+  padding: (v.$spacing-unit * .8) 0;
+}
+.logo-marca {
+  font-size: 1.35rem; color: v.$color-text-main !important; letter-spacing: .5px;
+  @include m.transition(color);
+  &:hover, &:focus { color: v.$color-primary !important; }
+}
+.nav-enlace {
+  color: v.$color-text-muted !important; font-weight: 600; font-size: .95rem;
+  padding: .5rem .75rem !important; border-radius: 6px;
+  @include m.transition(all);
+  &:hover, &:focus { color: v.$color-text-main !important; background-color: rgba(99,102,241,.15); }
+  &:active, &.active { color: #fff !important; background-color: v.$color-primary !important; }
 }

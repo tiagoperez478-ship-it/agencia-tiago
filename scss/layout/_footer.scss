@@ -1,17 +1,7 @@
-@use "../utilities/variables" as *;
-
+@use '../utilities/variables' as v;
 .footer-principal {
-  background-color: $color-card;
-  color: $color-secundario;
-  border-top: 1px solid rgba(255, 255, 255, 0.08);
-
-  .footer-enlace {
-    color: $color-secundario;
-    text-decoration: none;
-    transition: $transicion-suave;
-    
-    &:hover {
-      color: $color-primario;
-    }
-  }
+  background-color: v.$color-bg-header; border-top: 1px solid v.$color-border;
+  padding: (v.$spacing-unit * 2.5) v.$spacing-unit; text-align: center; margin-top: (v.$spacing-unit * 3);
 }
+.lista-footer { display: flex; justify-content: center; gap: (v.$spacing-unit * 1.5); margin-top: v.$spacing-unit; }
+.footer-enlace { color: v.$color-text-muted; text-decoration: none; transition: color .3s ease; &:hover, &:focus { color: v.$color-primary; } }

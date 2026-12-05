@@ -1,0 +1,6 @@
+@use '../utilities/variables' as v;
+.img-carousel { max-height: 400px; object-fit: cover; }
+.carousel-caption-custom {
+  background: rgba(17,24,39,.85); backdrop-filter: blur(4px); border-radius: 8px;
+  padding: v.$spacing-unit (v.$spacing-unit * 1.5); border: 1px solid v.$color-border;
+}
