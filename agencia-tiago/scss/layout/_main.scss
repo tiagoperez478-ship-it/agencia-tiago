@@ -1,0 +1,58 @@
+@use '../utilities/variables' as v;
+
+.main-layout {
+  width: 100%;
+  max-width: 1100px;
+  margin: v.$spacing-unit * 2 auto;
+  padding: 0 v.$spacing-unit;
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-unit * 2;
+}
+
+.hero-grid {
+  display: flex;
+  flex-direction: column;
+  gap: v.$spacing-unit * 1.5;
+}
+
+.contenedor-grilla {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: v.$spacing-unit * 1.25;
+  margin-top: v.$spacing-unit;
+}
+
+@media (min-width: v.$breakpoint-tablet) {
+  .main-layout {
+    padding: 0 v.$spacing-unit * 1.5;
+  }
+
+  .contenedor-grilla {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: v.$spacing-unit * 1.5;
+  }
+}
+
+@media (min-width: v.$breakpoint-desktop) {
+  .main-layout {
+    margin: v.$spacing-unit * 3 auto;
+    gap: v.$spacing-unit * 2.5;
+  }
+
+  .hero-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    grid-template-areas: "texto imagen";
+    align-items: center;
+    gap: v.$spacing-unit * 2;
+  }
+
+  .hero-texto { grid-area: texto; }
+  .hero-imagen { grid-area: imagen; }
+
+  .contenedor-grilla {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: v.$spacing-unit * 1.5;
+  }
+}
